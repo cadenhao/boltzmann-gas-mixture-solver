@@ -1,0 +1,27 @@
+# MATLAB generated files
+*.mat
+*.asv
+*.mex*
+*.mlappinstall
+*.mlpkginstall
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.synctex(busy)
